@@ -80,3 +80,41 @@ Step by Step Guide for Permission Builder
 ![SE Permission Dialog](http://i.imgur.com/TKQuNDM.png)
 
 11: With an SE added to your application the permission dialog should look similar to this.
+
+***
+
+Example Permission JSON:
+
+```
+[
+  {
+    "ref": "t_5d64c0d9aec202b3640d6299a77c1509-791",
+    "type": "type",
+    "access_level": "APP",
+    "access_type": "CREATE"
+  },
+  {
+    "ref": "t_5d64c0d9aec202b3640d6299a77c1509-791",
+    "type": "type",
+    "access_level": "APP",
+    "access_type": "READ"
+  },
+  {
+    "ref": "t_5d64c0d9aec202b3640d6299a77c1509-791",
+    "type": "type",
+    "access_level": "APP",
+    "access_type": "UPDATE"
+  },
+  {
+    "ref": "t_5d64c0d9aec202b3640d6299a77c1509-791",
+    "type": "type",
+    "access_level": "APP",
+    "access_type": "DELETE"
+  },
+  {
+    "ref": "Discovery Service",
+    "cloudlet"
+    "type": "service_enabler"
+  }
+]
+```
