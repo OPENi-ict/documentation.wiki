@@ -58,6 +58,12 @@ The Platform will send a GCM notification to the Android Device endpoint when it
 
 ### The Dashboards
 
-![Add Subscription](http://i.imgur.com/8Up5WYI.png)
+A Subscription interface exists on the Admin and User dashboards.
 
 ![User Dashboard](http://i.imgur.com/YI5Oo7D.png)
+
+The subscription interface is access via the _Subscriptions_ navigational item. The below example is a view of the _Add Subscription_ page where users can update their subscriptions.
+
+![Add Subscription](http://i.imgur.com/8Up5WYI.png)
+
+
