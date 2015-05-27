@@ -20,3 +20,11 @@ __N.B.__ The JSON for the SE should look like the following
 ```
 
 __Note '"isSE": true' is a required field for Service Enablers__
+
+---
+
+### Using a Service Enabler
+
+A User should never authenticate with a Service Enabler directly. 
+
+Instead the Service Enabler is added the the permission for an Application and the SE-Application permission pairing is handled on the core platform. see [here](https://github.com/OPENi-ict/documentation/wiki/Permission-Builder#service-enabler-permissions).
